@@ -21,8 +21,8 @@ public class TaiKhoanController {
     public List<TaiKhoan> getALL() {
         return repository.findAll();
     }
-    @GetMapping("/{id}")
-    public ResponseEntity<TaiKhoan> getById(@PathVariable Integer id) {
-        return repository.findById(id).map(ResponseEntity::ok).orElse(ResponseEntity.notFound().build());
-    }
+//    @GetMapping("/{id}")
+//    public ResponseEntity<TaiKhoan> getById(@PathVariable Integer id) {
+//        return repository.findById(id).map(ResponseEntity::ok).orElse(ResponseEntity.notFound().build());
+//    }
 }
